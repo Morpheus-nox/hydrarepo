@@ -1,1 +1,37 @@
-{"name":"Morpheus","downloads":[{"title":"My Furry Protogen 2","uploadDate":"2025-09-05T14:32:17+00:00","fileSize":"500 MB","uris":["https://archive.morpheusnox.shop/file/My%20Furry%20Protogen%202.zip"]}
+{
+  "name": "Morpheus",
+  "downloads": [
+    {
+      "title": "My Furry Protogen 2",
+      "uploadDate": "2025-09-05T14:32:17+00:00",
+      "fileSize": "500 MB",
+      "uris": [
+        "https://archive.morpheusnox.shop/file/My%20Furry%20Protogen%202.zip"
+      ]
+    },
+    {
+      "title": "My Furry Protogen 3",
+      "uploadDate": "2025-09-05T14:40:00+00:00",
+      "fileSize": "1 GB",
+      "uris": [
+        "https://archive.morpheusnox.shop/file/My%20Furry%20Protogen%203.zip"
+      ]
+    },
+    {
+      "title": "My Furry Protogen",
+      "uploadDate": "2025-09-05T14:50:00+00:00",
+      "fileSize": "200 MB",
+      "uris": [
+        "https://archive.morpheusnox.shop/file/My%20Furry%20Protogen.zip"
+      ]
+    },
+    {
+      "title": "My Femboy Roommate",
+      "uploadDate": "2025-09-05T15:00:00+00:00",
+      "fileSize": "750 MB",
+      "uris": [
+        "https://archive.morpheusnox.shop/file/My-Femboy-Roommate-1.1-pc.zip"
+      ]
+    }
+  ]
+}
